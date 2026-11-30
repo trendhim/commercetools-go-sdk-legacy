@@ -1283,6 +1283,7 @@ type OrderImportDraft struct {
 	ShippingAddress       *Address                         `json:"shippingAddress,omitempty"`
 	ShipmentState         ShipmentState                    `json:"shipmentState,omitempty"`
 	PaymentState          PaymentState                     `json:"paymentState,omitempty"`
+	PaymentInfo           *PaymentInfo                     `json:"paymentInfo,omitempty"`
 	Origin                CartOrigin                       `json:"origin,omitempty"`
 	OrderState            OrderState                       `json:"orderState,omitempty"`
 	OrderNumber           string                           `json:"orderNumber,omitempty"`
